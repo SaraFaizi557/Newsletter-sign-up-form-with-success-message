@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsletter sign-up form with success message</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="main" id="main">
+            <div class="part_1">
+            <h1 class="heading">Stay updated!</h1>
+            <p class="para">Join 60,000+ product managers receiving monthly updates on:</p>
+            <div class="list_part">
+                <div class="list">
+                    <img src="/images/icon-list.svg" alt="list_icon" class="list_icon">
+                    <h3 class="list_title">Product discovery and building what matters</h3>
+                </div>
+                <div class="list">
+                    <img src="/images/icon-list.svg" alt="list_icon" class="list_icon">
+                    <h3 class="list_title">Measuring to ensure updates are a success</h3>
+                </div>
+                <div class="list">
+                    <img src="/images/icon-list.svg" alt="list_icon" class="list_icon">
+                    <h3 class="list_title last">And much more!</h3>
+                </div>
+            </div>
+            <div class="row">
+                <h4 class="email_title">Email address</h4>
+                <h5 class="error" id="error">Valid email required</h5>
+            </div>
+            <input type="login" placeholder="email@comany.com" class="subscribe_input" id="input">
+            <div class="subscribe_btn" id="btn">Subscribe to monthly newsletter</div>
+        </div>
+        <div class="part_2"></div>
+    </main>
+    <div class="subscribed" id="subscribed">
+        <div class="area">
+            <img src="/images/icon-success.svg" alt="success_icon" class="success_icon">
+        <h2 class="heading_2">Thanks for subscribing!</h2>
+        <p class="para_2">A confirmation email has been sent to <span>ash@loremcompany.com</span>. Please open it and click the button inside to confirm your subscription.</p>
+        </div>
+        <div>
+            <button class="subscribe_btn btn" id="btn_2">Dismiss message</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
